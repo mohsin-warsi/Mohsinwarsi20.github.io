@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Mohsin Raza Portfolio</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    
+    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
+    <link rel="stylesheet" href="css/animate.css">
+    
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+
+    <link rel="stylesheet" href="css/aos.css">
+
+    <link rel="stylesheet" href="css/ionicons.min.css">
+    
+    <link rel="stylesheet" href="css/flaticon.css">
+    <link rel="stylesheet" href="css/icomoon.css">
+    <link rel="stylesheet" href="css/style.css">
+
+
+
+<style>
+
+/*======================================
+//--//-->   ABOUT
+======================================*/
+
+.about-mf .box-shadow-full {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.about-mf .about-img {
+  margin-bottom: 2rem;
+}
+
+.about-mf .about-img img {
+  margin-left: 10px;
+}
+
+
+.skill-mf .progress {
+  /* background-color: #cde1f8; */
+  margin: .5rem 0 1.2rem 0;
+  border-radius: 0;
+  height: .7rem;
+}
+
+.skill-mf .progress .progress-bar {
+  height: .7rem;
+  background-color: #ffbd39;
+}
+
+
+/* Animation styles */
+#typing-animation {
+  position: relative;
+  font-size: 30px;
+  font-weight: bold;
+  color: rgb(255, 255, 255);
+  overflow: hidden;
+  white-space: nowrap;
+  animation: typing 3s steps(20, end) infinite;
+}
+
+#typing-animation:before {
+  content: "";
+  /* position: absolute; */
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 100%;
+  background-color: #ccc;
+  animation: typing-cursor 0.5s ease-in-out infinite;
+}
+
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes typing-cursor {
+  from {
+    width: 5px;
+  }
+  to {
+    width: 0;
+  }
+}
+
+
+/* project image zoom effect */
+
+.zoom-effect {
+  overflow: hidden;
+  transition: transform 0.3s ease-out;
+}
+
+.zoom-effect:hover {
+  transform: scale(1.1);
+}
+
+
+</style>
+
+
+  </head>
+  <body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
+	  
+	  
+    <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar ftco-navbar-light site-navbar-target" id="ftco-navbar">
+	    <div class="container">
+	      <a class="navbar-brand" href="index.html">Mohsin Raza</a>
+	      <button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
+	        <span class="oi oi-menu"></span> Menu
+	      </button>
+
+	      <div class="collapse navbar-collapse" id="ftco-nav">
+	        <ul class="navbar-nav nav ml-auto">
+	          <li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
+	          <li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
+	          <li class="nav-item"><a href="#resume-section" class="nav-link"><span>Resume</span></a></li>
+	          <li class="nav-item"><a href="#project-section" class="nav-link"><span>Projects</span></a></li>
+			  <li class="nav-item"><a href="#sustainability-project-section" class="nav-link"><span>Sustainability-Product</span></a></li>
+	          <li class="nav-item"><a href="#contact-section" class="nav-link"><span>Contact</span></a></li>
+	        </ul>
+	      </div>
+	    </div>
+	  </nav>
+<section id="home-section" class="hero">
+    <div class="home-slider owl-carousel">
+        <div class="slider-item">
+            <div class="overlay"></div>
+            <div class="container">
+                <!-- MODIFIED: Classes updated for centering -->
+                <div class="row d-flex no-gutters slider-text js-fullheight align-items-center justify-content-center" data-scrollax-parent="true">
+
+                    <!-- REMOVED: The entire 'one-third' div for the image has been deleted. -->
+
+                    <!-- MODIFIED: The column classes are updated to center the content -->
+                    <div class="col-md-10 text-center ftco-animate" data-scrollax=" properties: { translateY: '70%' }">
+                        <div class="text">
+                            <h1 class="mb-4 mt-3">Hi, I'm <span>Mohsin Raza</span></h1>
+
+                            <!-- Element to contain animated typing -->
+                            <span id="typing-animation"></span>
+
+                            <script>
+                                // Initialize the typing animation
+                                const typingAnimationElement = document.getElementById('typing-animation');
+
+                                // Create an array of typing text
+                                const typingTexts = [
+                                    'Senior Merchandiser',
+									'Supply Chain & Production Planning',
+									'Sustainable Apparel'
+                                ];
+
+                                // Create a function to display the typing animation for a given text
+                               function playTypingAnimation(text) {
+									const typingSpeed = 50; // ms per character (adjust this for faster/slower typing)
+
+									// Clear existing text
+									typingAnimationElement.textContent = '';
+
+									// Animate each character
+									for (let i = 0; i < text.length; i++) {
+										setTimeout(() => {
+											typingAnimationElement.textContent += text[i];
+										}, i * typingSpeed);
+									}
+
+									// Wait until the text is fully typed, then restart
+									setTimeout(() => {
+										playTypingAnimation(typingTexts[(typingTexts.indexOf(text) + 1) % typingTexts.length]);
+									}, text.length * typingSpeed + 1000); // 1s pause after typing ends
+								}
+
+                                // Start the typing animation loop
+                                playTypingAnimation(typingTexts[0]);
+                            </script>
+
+                            <br>
+                            <br>
+                            <!-- <h2>Data Analyst</h2> -->
+                            <p>
+                                <a href="https://www.linkedin.com/in/mohsin-raza-a93b42102/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" class="btn btn-primary py-3 px-4">LinkedIn</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+    <section class="ftco-about img ftco-section ftco-no-pb" id="about-section">
+    	<div class="container">
+			<div class="row">
+				<div class="row d-flex align-items-stretch">
+				<!-- <div class="row d-flex"> -->
+					<div class="col-md-6 col-lg-5 d-flex">
+						<div class="img-about img d-flex align-items-stretch">
+							<div class="overlay">
+								<div class="row">
+									<div class="col-sm-6 col-md-5">
+									  <div class="about-img">
+										<img src="images/Mohsin Profile Image.jpg" class="img-fluid rounded b-shadow-a" alt="">
+									  </div>
+									</div>
+									<!-- Details next to profile image -->
+									<div class="col-sm-6 col-md-7">
+									  <div class="about-info">
+										<!-- <p><span class="title-s">Name: </span> <span>Aqsa Shabbir</span></p> -->
+										<p><span class="title-s">Job Role: </span> <span>Senior Merchandiser | Supply Chain & Production Planning | Sustainable Apparel </span></p>
+										<p><span class="title-s">Experience: </span> <span>5 Years</span></p>
+										<p><span class="title-s">Address: </span> <span>Turin, Italy</span></p>
+										<p><span class="title-s">Mobile: </span> <span>+39 3277647455</span></p>
+										<p><span class="title-s">Email: </span> <span>mohsinwarsi20@gmail.com</span></p>
+									  </div>
+									</div>
+								  </div>
+								  <!-- <div class="skill-mf">
+									<p class="title-s">Skills</p>
+									<span>SQL</span><br>
+									<span>Python</span><br>
+									<span>Data Visualization</span><br>
+									<span>Microsoft Office Suite</span><br>
+									<span>Statistical Analysis</span><br>
+									<span>Machine Learning</span><br>
+									<span>Visual Modeling Software</span>
+								</div> -->
+
+
+								<!-- <div class="skill-mf">
+									<p class="title-s">Skills</p>
+									<span>SQL</span> <span class="pull-right">95%</span>
+									<div class="progress">
+										<div class="progress-bar" role="progressbar" style="width: 95%;" aria-valuenow="95" aria-valuemin="0"
+											aria-valuemax="100"></div>
+									</div>
+									
+									<span>PYTHON</span> <span class="pull-right">85%</span>
+									<div class="progress">
+										<div class="progress-bar" role="progressbar" style="width: 85%" aria-valuenow="85" aria-valuemin="0"
+											aria-valuemax="100"></div>
+									</div>
+									
+									<span>Data Visualization</span> <span class="pull-right">90%</span>
+									<div class="progress">
+										<div class="progress-bar" role="progressbar" style="width: 90%" aria-valuenow="90" aria-valuemin="0"
+											aria-valuemax="100"></div>
+									</div>
+
+									<span>Microsoft Office Suite</span> <span class="pull-right">90%</span>
+									<div class="progress">
+										<div class="progress-bar" role="progressbar" style="width: 90%" aria-valuenow="90" aria-valuemin="0"
+											aria-valuemax="100"></div>
+									</div>
+									
+									<span>Statistical Analysis</span> <span class="pull-right">85%</span>
+									<div class="progress">
+										<div class="progress-bar" role="progressbar" style="width: 85%" aria-valuenow="85" aria-valuemin="0"
+											aria-valuemax="100"></div>
+									</div>
+									
+									<span>Machine Learning</span> <span class="pull-right">80%</span>
+									<div class="progress">
+										<div class="progress-bar" role="progressbar" style="width: 80%" aria-valuenow="80" aria-valuemin="0"
+											aria-valuemax="100"></div>
+									</div>
+
+									<span>Visual Modeling Software</span> <span class="pull-right">85%</span>
+									<div class="progress">
+										<div class="progress-bar" role="progressbar" style="width: 90%" aria-valuenow="90" aria-valuemin="0"
+											aria-valuemax="100"></div>
+									</div>
+								</div> -->
+							</div>
+						</div>
+					</div>
+					
+					<div class="col-md-6 col-lg-7 pl-lg-5 pb-5">
+						<div class="row justify-content-start pb-3">
+							<div class="col-md-12 heading-section ftco-animate">
+								
+								<h1 class="big">About</h1>
+								<h2 class="mb-4">About Me</h2>
+								
+								<p> Senior Merchandiser with over five years of experience managing end-to-end apparel supply chains for global fashion brands. Strong background in production planning, demand and capacity alignment, supplier coordination, costing control, and sustainability traceability. Experienced in handling high-volume seasonal collections, improving delivery performance, and maintaining compliance across testing and quality processes. Combines hands-on manufacturing exposure with data-driven merchandising execution.</p>
+								<ul class="about-info mt-4 px-md-0 px-2">
+									    <li class="d-flex"><span>Profile:</span> <span>Senior Merrchandiser</span></li>
+    									<li class="d-flex"><span>Key Skills:</span> <span>Microsoft Office, ERP Oracle, Ansys (Engineering Simulation), Granta, Moldex 3D, Adobe (Photoshop, Illustrator), Computer Information Technology</span></li>
+    									<!-- <li class="d-flex"><span>Domain:</span> <span>Academia, Engineering, Supply Chain, Retail</span></li> -->
+    									<li class="d-flex"><span>Education:</span> <span>M.S. Advanced Materials Engineering for Industry 4.0, B.S. Polymer Engineering</span></li>
+    									<!-- <li class="d-flex"><span>Tools:</span> <span>Power BI, Tableau, SAS, Jupyter Notebook</span></li> -->
+    									<li class="d-flex"><span>Languages:</span> <span>English,Italian,Urdu</span></li>
+    									<!-- <li class="d-flex"><span>Interests:</span> <span>Data Storytelling, Teaching & Mentorship, Research</span></li> -->
+									
+								</ul>
+							</div>
+						</div>
+
+
+						<!-- <div class="counter-wrap ftco-animate d-flex mt-md-3">
+							<div class="text">
+								<p class="mb-4">
+									<span class="number" data-number="30">0</span> <span>+</span>
+									<span>&nbsp; Projects completed</span>
+								</p>
+								<p><a href="https://github.com/AqsaShabir12?tab=repositories" class="btn btn-primary py-3 px-3">GitHub</a></p>
+							</div>
+						</div> -->
+					</div>
+				</div>
+			</div>
+		</div>
+    </section>
+
+
+
+	
+    <section class="ftco-section ftco-no-pb" id="resume-section">
+    	<div class="container">
+    		<div class="row justify-content-center pb-5">
+          <div class="col-md-10 heading-section text-center ftco-animate">
+          	<h1 class="big big-2">Resume</h1>
+            <h2 class="mb-4">Resume</h2>
+            <p>Experience in supply chain management, merchandising operations, production planning, product development, and sustainability compliance.</p>
+          </div>
+        </div>
+
+		<div class="row">
+			<h1 class="big-4">Experience</h1>
+			<div class="underline"></div>
+		</div>
+		<br>
+		
+
+			<div class="row">
+
+				<!-- H&M Experience -->
+				<div class="col-md-12">
+					<div class="resume-wrap ftco-animate">
+						<span class="date">Sep 2018 – Oct 2023</span>
+						<h2>H&M Hennes & Mauritz AB</h2>
+						<span class="position">Stockholm, Sweden (Liaison Office – Karachi)</span>
+						<p class="mt-2">
+							<a href="https://www2.hm.com" target="_blank">https://www2.hm.com</a>
+						</p>
+
+						<!-- Senior Merchandiser -->
+						<h5 class="mt-4">Senior Merchandiser | Oct 2021 – Oct 2023</h5>
+						<ul>
+							<li>Led end-to-end execution of seasonal apparel programs from planning and costing through bulk production, testing, and global delivery.</li>
+							<li>Managed seasonal orders totaling 2–3 million pieces across 10+ suppliers and 50+ global destinations.</li>
+							<li>Scaled seasonal order volumes by 3× over two years while maintaining 95%+ delivery accuracy.</li>
+							<li>Directed demand and capacity planning to align supplier output with seasonal forecasts, reducing production bottlenecks by 20%.</li>
+							<li>Improved on-time delivery by 15% through structured critical path tracking and delivery risk mitigation.</li>
+							<li>Owned seasonal order budgets, confirmations, and margin targets.</li>
+							<li>Acted as primary coordination point between suppliers, sourcing, logistics, and quality teams.</li>
+							<li>Led sustainability and material traceability initiatives using Textile Genesis, transitioning 100% of assigned collections to certified sustainable materials.</li>
+							<li>Oversaw product testing and compliance with Intertek, SGS, and BCI, reducing approval delays and re-testing cycles by 25%.</li>
+						</ul>
+
+						<!-- Merchandiser -->
+						<h5 class="mt-4">Merchandiser | Oct 2019 – Sep 2021</h5>
+						<ul>
+							<li>Supported bulk production execution across 11 seasons with responsibility for supplier coordination and costing accuracy.</li>
+							<li>Managed production execution for 50+ styles per season across multiple suppliers.</li>
+							<li>Executed cost negotiations and maintained 100% accurate costing and BOM data in Oracle ERP.</li>
+							<li>Led product testing workflows to ensure compliance prior to shipment approvals.</li>
+							<li>Reduced sampling and testing lead times by 20% through improved lab scheduling and vendor coordination.</li>
+							<li>Tracked production milestones to support on-time seasonal launches.</li>
+						</ul>
+
+						<!-- Assistant Merchandiser -->
+						<h5 class="mt-4">Assistant Merchandiser | Sep 2018 – Sep 2019</h5>
+						<ul>
+							<li>Coordinated product costing and production planning in Oracle ERP for 30+ seasonal styles.</li>
+							<li>Monitored daily production across 5+ suppliers to ensure adherence to confirmed timelines.</li>
+							<li>Streamlined coordination between sourcing, quality, and logistics teams, reducing follow-up delays by 15%.</li>
+						</ul>
+					</div>
+				</div>
+
+				<!-- Sarena Apparel -->
+				<div class="col-md-12">
+					<div class="resume-wrap ftco-animate">
+						<span class="date">Apr 2018 – Sep 2018</span>
+						<h2>MTO – Marketing (Workwear Division)</h2>
+						<span class="position">Sarena Apparel (Pvt.) Ltd., Lahore, Pakistan</span>
+						<p class="mt-2">
+							<a href="https://sarenapk.com/apparel" target="_blank">https://sarenapk.com/apparel</a>
+						</p>
+						<ul>
+							<li>Supported product development for 15+ workwear styles, coordinating materials, sampling, and approval activities.</li>
+							<li>Prepared costing sheets and BOMs for buyer submissions, supporting pricing alignment and approval readiness.</li>
+							<li>Coordinated sampling and approval follow-ups, reducing development rework and submission delays.</li>
+						</ul>
+					</div>
+				</div>
+
+				<!-- Internship: Midas Safety -->
+				<div class="col-md-12">
+					<div class="resume-wrap ftco-animate">
+						<span class="date">Jan 2017 – Dec 2017</span>
+						<h2>Intern – Gloves Division</h2>
+						<span class="position">Midas Safety Ltd., Faisalabad, Pakistan</span>
+						<p class="mt-2">
+							<a href="https://www.midassafety.com" target="_blank">https://www.midassafety.com</a>
+						</p>
+						<ul>
+							<li>Revised thread and fabric consumption for 150+ products, improving BOM accuracy.</li>
+							<li>Drove cost-control initiatives by correcting consumption and reducing material waste by 10–15%.</li>
+							<li>Collaborated with production and industrial engineering teams to validate material usage.</li>
+						</ul>
+					</div>
+				</div>
+
+				<!-- Internship: Alkaram -->
+				<div class="col-md-12">
+					<div class="resume-wrap ftco-animate">
+						<span class="date">Jul 2016 – Dec 2016</span>
+						<h2>Intern – Home Textile Division</h2>
+						<span class="position">Alkaram Textile Mills Pvt. Ltd., Karachi, Pakistan</span>
+						<p class="mt-2">
+							<a href="https://alkaram.com" target="_blank">https://alkaram.com</a>
+						</p>
+						<ul>
+							<li>Supported production planning and order flow for home textile products.</li>
+							<li>Assisted in product development including materials, sampling, and specification alignment.</li>
+							<li>Worked with IKEA product flow and compliance protocols, supporting documentation and process adherence.</li>
+						</ul>
+					</div>
+				</div>
+
+				<!-- Internship: Indus Dyeing -->
+				<div class="col-md-12">
+					<div class="resume-wrap ftco-animate">
+						<span class="date">Jul 2015 – Dec 2015</span>
+						<h2>Intern – Yarn Manufacturing Division</h2>
+						<span class="position">Indus Dyeing & Manufacturing Co. Ltd., Hyderabad, Pakistan</span>
+						<p class="mt-2">
+							<a href="https://indus-group.com/indus-dyeing-manufacturing-company-limited/" target="_blank">
+								https://indus-group.com
+							</a>
+						</p>
+						<ul>
+							<li>Gained hands-on exposure to yarn manufacturing processes across spinning stages.</li>
+							<li>Observed machine operations related to yarn count, strength, and consistency.</li>
+							<li>Followed quality and process control protocols supporting production efficiency.</li>
+							<li>Assisted with process monitoring and production documentation.</li>
+						</ul>
+					</div>
+				</div>
+
+			</div>
+		<br>
+		<br>
+
+		<div class="row">
+			<h1 class="big-4">Education</h1>
+			<div class="underline"></div>
+		</div>
+		<br>
+		
+			<div class="row">
+    			<div class="col-md-6">
+					<div class="resume-wrap ftco-animate">
+					<span class="date">Sep 2023 – Oct 2025</span>
+					<h2>Master of Science – Advanced Material Engineering for Industry 4.0</h2>
+					<span class="position">
+						<a href="https://www.polito.it/" target="_blank" rel="noopener noreferrer">
+						Politecnico di Torino
+						</a>
+					</span>
+
+					<p class="mt-4 mb-2"><strong>Master’s Thesis:</strong> Strength-to-Density Optimization of Foamed Concrete</p>
+					<p class="mt-2">
+						Conducted experimental research on foamed concrete mix designs to improve compressive strength while reducing
+						material density for potential structural applications.
+					</p>
+					<p class="mt-2">
+						Collaboration: 
+						<a href="https://www.lpmpref.it/" target="_blank" rel="noopener noreferrer">LPM</a>
+					</p>
+					</div>
+				</div>
+
+				<!-- BSc -->
+				<div class="col-md-6">
+					<div class="resume-wrap ftco-animate">
+					<span class="date">Oct 2014 – Apr 2018</span>
+					<h2>Bachelor of Science – Industrial Engineering (Textile Engineering)</h2>
+					<span class="position">
+						<a href="https://www.ntu.edu.pk/" target="_blank" rel="noopener noreferrer">
+						National Textile University
+						</a>
+					</span>
+
+					<p class="mt-4 mb-2"><strong>Bachelor’s Thesis:</strong> Supply Chain Optimization Software for Football Manufacturing</p>
+					<p class="mt-2">
+						Developed a software-based solution to improve supply chain management in football manufacturing, enabling efficient
+						production planning across multiple sizes and styles, reducing lead times, and optimizing material utilization.
+					</p>
+					<p class="mt-2">
+						Industry Partner:
+						<a href="https://awansports.com.pk/" target="_blank" rel="noopener noreferrer">Awan Sports</a>
+					</p>
+					</div>
+				</div>
+    		</div>
+
+		<div class="row">
+			<h1 class="big-4">Certificates</h1>
+			<div class="underline"></div>
+		</div>
+		<br>
+		
+			<div class="row d-flex justify-content-center">
+			<div class="col-md-6 d-flex ftco-animate">
+				<div class="resume-wrap ftco-animate">
+				<h2>Certificate in Information Technology (CIT)</h2>
+				<span class="position">Khana-e-Farhang Iran (CCIRI), Hyderabad</span>
+				<p class="mt-2">
+					<a href="https://ur.icro.ir/Hyderabad" target="_blank" rel="noopener noreferrer">
+					https://ur.icro.ir/Hyderabad
+					</a>
+				</p>
+				<p class="mt-4">
+					Completed training in Microsoft Office applications, database fundamentals, web designing, graphic designing,
+					photography and image editing, and video editing to support digital, analytical, and documentation workflows.
+				</p>
+				</div>
+			</div>
+			
+
+    		<!-- <div class="row justify-content-center mt-5">
+    			<div class="col-md-6 text-center ftco-animate">
+    				<p><a href="https://drive.google.com/file/d/16tZbTwTL7SEWMT0QGIldASK83keHabBq/view?usp=sharing" class="btn btn-primary py-4 px-5">Download CV</a></p>
+    			</div>
+    		</div> -->
+    	</div>
+    </section>
+	<section class="ftco-section" id="project-section">
+	<div class="container">
+
+		<!-- Section Heading -->
+		<div class="row justify-content-center mb-5 pb-3">
+		<div class="col-md-8 heading-section text-center ftco-animate">
+			<h1 class="big big-2">Projects</h1>
+			<h2 class="mb-4">Academic & Technical Projects</h2>
+			<p>Selected academic and technical projects focusing on materials engineering, sustainability, and structural optimization.</p>
+		</div>
+		</div>
+
+		<div class="row d-flex">
+
+		<!-- Project 1 -->
+		<div class="col-md-6 col-lg-4 d-flex ftco-animate">
+			<div class="blog-entry justify-content-end">
+			<div class="text mt-3 d-block">
+				<h3 class="heading">Life Cycle Assessment (LCA) of Metal vs. Plastic Eyeglass Frames</h3>
+				<ul>
+				<li>Conducted comparative LCA across raw material extraction, manufacturing, and end-of-life stages.</li>
+				<li>Evaluated carbon footprint, energy consumption, and recyclability to support sustainable material selection.</li>
+				</ul>
+			</div>
+			</div>
+		</div>
+
+		<!-- Project 2 -->
+		<div class="col-md-6 col-lg-4 d-flex ftco-animate">
+			<div class="blog-entry justify-content-end">
+			<div class="text mt-3 d-block">
+				<h3 class="heading">Material Selection for Skeletal Drone Frame</h3>
+				<ul>
+				<li>Evaluated candidate materials based on strength-to-weight ratio, stiffness, and manufacturability.</li>
+				<li>Applied material selection methodologies to optimize structural performance while minimizing mass.</li>
+				</ul>
+			</div>
+			</div>
+		</div>
+
+		<!-- Project 3 -->
+		<div class="col-md-6 col-lg-4 d-flex ftco-animate">
+			<div class="blog-entry justify-content-end">
+			<div class="text mt-3 d-block">
+				<h3 class="heading">Structural Optimization of Automotive Suspension & Rubber Support (ANSYS)</h3>
+				<ul>
+				<li>Performed FEA simulations in ANSYS to evaluate stress, deformation, and load transfer behavior.</li>
+				<li>Optimized geometry and material properties under service loading conditions.</li>
+				</ul>
+			</div>
+			</div>
+		</div>
+
+		<!-- Project 4 -->
+		<div class="col-md-6 col-lg-4 d-flex ftco-animate">
+			<div class="blog-entry justify-content-end">
+			<div class="text mt-3 d-block">
+				<h3 class="heading">Injection Molding Optimization using Moldex3D</h3>
+				<ul>
+				<li>Simulated injection molding processes to analyze flow behavior, warpage, and cooling efficiency.</li>
+				<li>Optimized processing parameters to reduce defects and improve part quality.</li>
+				</ul>
+			</div>
+			</div>
+		</div>
+
+		<!-- Project 5 -->
+		<div class="col-md-6 col-lg-4 d-flex ftco-animate">
+			<div class="blog-entry justify-content-end">
+			<div class="text mt-3 d-block">
+				<h3 class="heading">Mechanical Fastening of Aluminum to CFRP for Aerospace Applications</h3>
+				<ul>
+				<li>Studied mechanical joining techniques for aluminum–CFRP hybrid structures.</li>
+				<li>Analyzed load transfer, stress concentration, and failure modes under aerospace constraints.</li>
+				</ul>
+			</div>
+			</div>
+		</div>
+
+		</div>
+	</div>
+	</section>
+	<section class="ftco-section" id="sustainability-project-section">
+	<div class="container">
+
+		<!-- Section Heading -->
+		<div class="row justify-content-center mb-5 pb-3">
+		<div class="col-md-8 heading-section text-center ftco-animate">
+			<h1 class="big big-2">Featured Work</h1>
+			<h2 class="mb-4">Sustainable Product Development</h2>
+			<p>
+			Selected sustainable denim-based kidswear concepts developed at H&amp;M and showcased during
+			H&amp;M Fashion Week as part of an internal sustainability and innovation initiative.
+			</p>
+		</div>
+		</div>
+
+		<!-- Images Row -->
+		<div class="row mb-5 justify-content-center">
+		<div class="col-md-4 ftco-animate text-center">
+			<img src="images/Picture1.jpg" class="img-fluid mb-3" alt="Sustainable denim kidswear pants">
+		</div>
+		<div class="col-md-4 ftco-animate text-center">
+			<img src="images/Picture2.jpg" class="img-fluid mb-3" alt="Sustainable denim kidswear overall front">
+		</div>
+		<div class="col-md-4 ftco-animate text-center">
+			<img src="images/Picture3.jpg" class="img-fluid mb-3" alt="Sustainable denim kidswear overall back">
+		</div>
+		</div>
+
+		<!-- Project Description -->
+		<div class="row justify-content-center">
+		<div class="col-md-10 ftco-animate">
+			<div class="resume-wrap">
+			<h3 class="mb-3">Sustainable Product Development – Selected at H&amp;M Fashion Week</h3>
+			<ul>
+				<li>
+				Developed sustainable denim-based kidswear concepts selected and showcased during
+				<strong>H&amp;M Fashion Week</strong> as part of an internal sustainability and innovation initiative.
+				</li>
+				<li>
+				Designed and developed denim garments using responsible material choices and
+				durability-focused construction techniques.
+				</li>
+				<li>
+				Applied sustainability principles including material efficiency, extended product life,
+				and waste reduction throughout the development process.
+				</li>
+				<li>
+				Collaborated with cross-functional teams across design, sourcing, and merchandising
+				during concept development and evaluation.
+				</li>
+				<li>
+				Selected among internal submissions in recognition of innovation, sustainability focus,
+				and commercial relevance.
+				</li>
+			</ul>
+			</div>
+		</div>
+		</div>
+
+	</div>
+	</section>
+<!-- 
+	<section class="ftco-section ftco-no-pt ftco-no-pb ftco-counter img" id="section-counter">
+      <div class="container">
+		<div class="row d-md-flex align-items-center">
+          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
+            <div class="block-18">
+              <div class="text">
+                <strong class="number" data-number="2">0</strong>
+                <span>Publications</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
+            <div class="block-18">
+              <div class="text">
+                <strong class="number" data-number="30">0</strong>
+                <span>Projects</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
+            <div class="block-18">
+              <div class="text">
+                <strong class="number" data-number="80">0</strong>
+                <span>Mentored Students</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
+            <div class="block-18">
+              <div class="text">
+                <strong class="number" data-number="2">0</strong>
+                <span>Seminar Talks</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+	
+	  <div class="ftco-section ftco-hireme img margin-top" style="background-image: url(images/bg_1.jpg)">
+			<div class="container">
+				<!-- <div class="row justify-content-center"> -->
+					<!-- <div class="col-md-7 ftco-animate text-center"> -->
+						<!-- <h2>More projects on<span> Github  </span> </h2> -->
+						<!-- <div class="heading"> <h4>My favourite part: Turning flat, boring data into engaging stories through visualizations.</h4> -->
+						<!-- <br> -->
+						<!-- <p><a href="https://github.com/AqsaShabir12?tab=repositories" class="btn btn-primary py-3 px-5">GitHub</a></p> -->
+						<!-- </div> -->
+					<!-- </div> -->
+				<!-- </div> -->
+			<!-- </div> -->
+		<!-- </div> -->
+	<!-- </section> --> 
+
+
+
+    <section class="ftco-section contact-section ftco-no-pb" id="contact-section">
+      <div class="container">
+      	<div class="row justify-content-center mb-5 pb-3">
+          <div class="col-md-7 heading-section text-center ftco-animate">
+            <h1 class="big big-2">Contact</h1>
+            <h2 class="mb-4">Contact Me</h2>
+            <p>Below are the details to reach out to me!</p>
+          </div>
+        </div>
+
+        <div class="row d-flex contact-info mb-5">
+          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+          	<div class="align-self-stretch box p-4 text-center">
+          		<div class="icon d-flex align-items-center justify-content-center">
+          			<span class="icon-map-signs"></span>
+          		</div>
+          		<h3 class="mb-4">Address</h3>
+	            <p>Turin, Italy</p>
+	          </div>
+          </div>
+          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+          	<div class="align-self-stretch box p-4 text-center">
+          		<div class="icon d-flex align-items-center justify-content-center">
+          			<span class="icon-phone2"></span>
+          		</div>
+          		<h3 class="mb-4">Contact Number</h3>
+	            <p><a href="tel://0101010101">+39 327 7647 455</a></p>
+	          </div>
+          </div>
+		  <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+			<div class="align-self-stretch box p-4 text-center">
+				<div class="icon d-flex align-items-center justify-content-center">
+				<span class="icon-linkedin"></span>
+				</div>
+				<h3 class="mb-4">LinkedIn</h3>
+				<p>
+				<a href="https://www.linkedin.com/in/mohsin-raza-a93b42102/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank">
+					mohsin-raza-warsi
+				</a>
+				</p>
+			</div>
+		   </div>
+
+          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+          	<div class="align-self-stretch box p-4 text-center">
+          		<div class="icon d-flex align-items-center justify-content-center">
+          			<span class="icon-paper-plane"></span>
+          		</div>
+          		<h3 class="mb-4">Email Address</h3>
+	            <p><a href="mailto:Mohsinwarsi20@gmail.com">Mohsinwarsi20@gmail.com</a></p>
+	          </div>
+          </div>
+		  
+          <!-- <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+          	<div class="align-self-stretch box p-4 text-center">
+          		<div class="icon d-flex align-items-center justify-content-center">
+          			<span class="icon-globe"></span>
+          		</div>
+          		<h3 class="mb-4">Download Resume</h3>
+	            <p><a href="https://drive.google.com/file/d/16tZbTwTL7SEWMT0QGIldASK83keHabBq/view?usp=sharing">resumelink</a></p>
+	          </div>
+          </div> -->
+
+		  <div class="container">
+			<br>
+			<br>
+			<div class="row justify-content-center">
+				<div class="col-md-7 ftco-animate text-center">
+					<!-- <h2>Have a<span> Question?  </span> <a href="https://forms.gle/uLaTShUKXraAvHJ77" class="btn btn-primary py-3 px-5">Click Here</a> </h2> -->
+				</div>
+			</div>
+				<br>
+					<ul class="ftco-footer-social list-unstyled d-flex justify-content-center align-items-center mb-0">
+					  <!-- <li class="ftco-animate normal-txt">Find me on  </li> -->
+					  <!-- <li class="ftco-animate"><a href="https://www.youtube.com/@RishabhMishraOfficial"><span class="icon-youtube"></span></a></li> -->
+					  <!-- <li class="ftco-animate"><a href="https://www.linkedin.com/in/mohsin-raza-warsi-a93b42102"><span class="icon-linkedin"></span></a></li>   -->
+					  <!-- <li class="ftco-animate"><a href="https://github.com/AqsaShabir12"><span class="icon-github"></span></a></li> -->
+					  <!-- <li class="ftco-animate"><a href="https://twitter.com/rishabhnmishra"><span class="icon-facebook"></span></a></li>
+				      <li class="ftco-animate"><a href="https://www.instagram.com/rishabhnmishra/"><span class="icon-instagram"></span></a></li> -->
+					</ul>
+				<br>
+		   </div>
+   </div>
+ </section>
+
+
+ 
+	
+    <footer class="ftco-footer ftco-section">
+		<div class="container">
+		  <div class="row">
+			<div class="col-md-12 text-center">
+  
+			  <p><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+	Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | This template is made with <i class="icon-heart color-danger" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank">Colorlib</a>
+	<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></p>
+			</div>
+		  </div>
+		</div>
+	  </footer>
+
+
+  <!-- loader -->
+  <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
+
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/jquery-migrate-3.0.1.min.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/jquery.easing.1.3.js"></script>
+  <script src="js/jquery.waypoints.min.js"></script>
+  <script src="js/jquery.stellar.min.js"></script>
+  <script src="js/owl.carousel.min.js"></script>
+  <script src="js/jquery.magnific-popup.min.js"></script>
+  <script src="js/aos.js"></script>
+  <script src="js/jquery.animateNumber.min.js"></script>
+  <script src="js/scrollax.min.js"></script>
+  
+  <script src="js/main.js"></script>
+    
+  </body>
+</html>
